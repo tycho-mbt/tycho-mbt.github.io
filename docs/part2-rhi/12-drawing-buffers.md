@@ -1,11 +1,11 @@
-# Chapter 6: Drawing, Uniforms & Push Constants
+# Chapter 12: Drawing, Uniforms & Push Constants
 
 > **Examples**: `examples/rhi/vertex`, `examples/rhi/uniform`, `examples/rhi/push-constant`, `examples/rhi/3d-cube`
 
 ![rhi/3d-cube screenshot](https://raw.githubusercontent.com/tycho-mbt/examples/main/rhi/3d-cube/screenshot.png)
 *`examples/rhi/3d-cube` — Indexed 3D cube with vertex buffers, depth testing, and uniform/push-constant transforms.*
 
-In Chapter 5, our triangle's vertices were hard-coded inside the vertex shader. Real 3D meshes have thousands or millions of vertices stored in GPU memory, transformed by per-frame camera matrices and per-object model matrices. In this chapter, we cover how data flows from CPU arrays into GPU buffers and shaders.
+In Chapter 11, our triangle's vertices were hard-coded inside the vertex shader. Real 3D meshes have thousands or millions of vertices stored in GPU memory, transformed by per-frame camera matrices and per-object model matrices. In this chapter, we cover how data flows from CPU arrays into GPU buffers and shaders.
 
 ---
 

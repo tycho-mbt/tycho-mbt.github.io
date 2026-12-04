@@ -1,4 +1,4 @@
-# Chapter 13: Mesh Shaders & Inline Ray Query
+# Chapter 25: Mesh Shaders & Inline Ray Query
 
 > **Examples**: `examples/rhi/mesh`, `examples/rhi/rayquery-stencil`, `examples/dx12/mesh`, `examples/dx12/rayquery`, `examples/3d/ray-shadow`
 

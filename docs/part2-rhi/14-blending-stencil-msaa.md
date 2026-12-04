@@ -1,4 +1,4 @@
-# Chapter 8: Blending, Depth/Stencil & MSAA
+# Chapter 14: Blending, Depth/Stencil & MSAA
 
 > **Examples**: `examples/rhi/depth`, `examples/rhi/msaa-offscreen`, `examples/rhi/pipeline-instancing`, `examples/rhi/rayquery-stencil`
 

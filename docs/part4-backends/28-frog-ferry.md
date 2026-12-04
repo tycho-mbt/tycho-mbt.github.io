@@ -1,4 +1,4 @@
-# Chapter 16: Case Study — Frog Ferry
+# Chapter 28: Case Study — Frog Ferry
 
 > **Example**: `examples/general/frog-ferry`  
 > **Layers Used**: `tycho_3d` + `tycho_2d` + `tycho_geometry` + `tycho_math` + `tycho_window`

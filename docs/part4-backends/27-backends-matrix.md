@@ -1,4 +1,4 @@
-# Chapter 15: Low-Level Backends & Platform Matrix
+# Chapter 27: Low-Level Backends & Platform Matrix
 
 > **Modules**: `tycho_vulkan`, `tycho_dx12`, `tycho_metal`, `tycho_webgpu`, `tycho_window`  
 > **Matrix Source**: `tycho/matrix.toml`

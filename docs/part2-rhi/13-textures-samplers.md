@@ -1,4 +1,4 @@
-# Chapter 7: Textures, Samplers & Mipmaps
+# Chapter 13: Textures, Samplers & Mipmaps
 
 > **Modules**: `laplaceliu/tycho`, `laplaceliu/tycho_image`, `laplaceliu/tycho_io`  
 > **Examples**: `examples/rhi/texture`, `examples/rhi/sampler`, `examples/rhi/textures-samplers`, `examples/rhi/reflection-mipmaps`

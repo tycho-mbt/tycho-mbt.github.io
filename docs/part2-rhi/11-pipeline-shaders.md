@@ -1,4 +1,4 @@
-# Chapter 5: Shaders & The Rendering Pipeline
+# Chapter 11: Shaders & The Rendering Pipeline
 
 > **Modules**: `laplaceliu/tycho_shader` (`shader/`), `laplaceliu/tycho` (`PipelineDesc`)  
 > **Example**: `examples/rhi/triangle`

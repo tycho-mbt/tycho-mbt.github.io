@@ -1,4 +1,4 @@
-# Chapter 9: Compute Shaders & Storage Images
+# Chapter 15: Compute Shaders & Storage Images
 
 > **Examples**: `examples/rhi/compute`, `examples/rhi/compute-storage-image`, `examples/rhi/bench`
 

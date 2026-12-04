@@ -1,4 +1,4 @@
-# Chapter 11: Shadows, Post-Processing & Anti-Aliasing
+# Chapter 20: Shadows, Post-Processing & Anti-Aliasing
 
 > **Examples**: `examples/rhi/shadow-hdr`, `examples/rhi/mrt-postprocess`, `examples/3d/shadow-atlas`, `examples/3d/point-shadow`, `examples/3d/ssao`, `examples/3d/taa`
 

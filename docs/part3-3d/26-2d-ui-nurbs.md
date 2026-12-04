@@ -1,4 +1,4 @@
-# Chapter 14: 2D Vector Graphics, Declarative UI & NURBS CAD
+# Chapter 26: 2D Vector Graphics, Declarative UI & NURBS CAD
 
 > **Modules**: `laplaceliu/tycho_2d`, `laplaceliu/tycho_ui`, `laplaceliu/tycho_nurbs`, `laplaceliu/tycho_nurbs_mesh`  
 > **Examples**: `examples/2d/showcase`, `examples/ui/gallery`, `examples/nurbs/surfaces`

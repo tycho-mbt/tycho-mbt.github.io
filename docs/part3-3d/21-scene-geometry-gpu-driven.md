@@ -1,4 +1,4 @@
-# Chapter 12: Geometry, Scene Graph, Animation & GPU-Driven Rendering
+# Chapter 21: Geometry, Scene Graph, Animation & GPU-Driven Rendering
 
 > **Modules**: `laplaceliu/tycho_geometry`, `laplaceliu/tycho_3d`  
 > **Examples**: `examples/3d/hello`, `examples/3d/gltf`, `examples/3d/gltf-animation`, `examples/3d/batch-lod-bvh`, `examples/3d/gpu-driven`, `examples/rhi/indirect-bindless`
@@ -72,7 +72,7 @@ Hierarchy features:
 
 ## 12.4 BVH Picking, LOD, Bindless & GPU-Driven Culling
 
-### Ray Picking with Per-Mesh BVH (Luna Ch. 17)
+### Ray Picking with Per-Mesh BVH (cf. Luna Ch. 16)
 When the user clicks pixel `(px, py)`:
 1. `cam.screen_ray_pixels(px, py, w, h)` unprojects the click into a world-space `Ray`.
 2. `renderer.pick_pixels(scene, cam_id, px, py)` tests the ray against each node's `world_bounds` AABB, transforms the ray into local space, and traverses a **Bounding Volume Hierarchy (`MeshBvh`)** to return the exact `PickHit` (node, distance, hit point, triangle index).

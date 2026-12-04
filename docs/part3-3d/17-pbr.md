@@ -1,4 +1,4 @@
-# Chapter 10: Physically Based Rendering & IBL
+# Chapter 17: Physically Based Rendering & IBL
 
 > **Modules**: `laplaceliu/tycho`, `laplaceliu/tycho_3d`  
 > **Examples**: `examples/rhi/pbr-showcase`, `examples/3d/hdr-ibl`, `examples/3d/clearcoat`, `examples/3d/iridescence-lamp`, `examples/3d/transmission`

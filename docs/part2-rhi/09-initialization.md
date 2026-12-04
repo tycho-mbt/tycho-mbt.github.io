@@ -1,4 +1,4 @@
-# Chapter 4: Architecture & Initialization
+# Chapter 9: Architecture & Initialization
 
 > **Modules**: `laplaceliu/tycho` (`tycho/rhi`, `tycho/app`, `tycho/plat`, `tycho/pool`)  
 > **Examples**: `examples/rhi/window`, `examples/dx12/rhi-triangle`, `examples/metal/smoke`, `examples/webgpu/smoke`
