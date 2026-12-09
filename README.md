@@ -24,3 +24,8 @@ npm run docs:build
 ```
 
 Published automatically to `https://tycho-mbt.github.io/` via `.github/workflows/deploy.yml`.
+## License & Attribution
+
+Licensed under the Apache License, Version 2.0 ([LICENSE](LICENSE)).
+
+Book structure is inspired by Frank D. Luna's *Introduction to 3D Game Programming with DirectX 12*; all MoonBit code and prose are original to the Tycho project.
